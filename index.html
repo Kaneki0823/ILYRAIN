@@ -1,0 +1,487 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#291d1b">
+  <meta name="description" content="A special bouquet, made with love for Rain.">
+
+  <title>A Bouquet for Rain 🤎</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="background-glow"></div>
+  <div class="film-grain"></div>
+
+  <div id="petal-layer"></div>
+  <div id="butterfly-layer"></div>
+
+  <!-- HEADER -->
+
+  <header class="topbar">
+    <div class="brand">for Rain <span>♡</span></div>
+
+    <div class="chapter-indicator">
+      <span id="chapter-number">01</span>
+      <div class="progress-track">
+        <div id="progress-fill"></div>
+      </div>
+      <span>05</span>
+    </div>
+
+    <button id="music-toggle" class="music-button">
+      ♫ <span>Music off</span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- =================================
+         CHAPTER 1: THE GRAND BOUQUET
+    ================================== -->
+
+    <section class="scene active" id="scene-1">
+
+      <div class="intro-content">
+
+        <div class="eyebrow intro-reveal">
+          A LITTLE GIFT, MADE WITH LOVE
+        </div>
+
+        <h1 class="main-heading intro-reveal">
+          For someone<br>
+          <span>very special.</span>
+        </h1>
+
+        <p class="intro-description intro-reveal">
+          A little celebration of you, your hard work,
+          and all the beautiful things still waiting ahead.
+        </p>
+
+        <!-- BOUQUET STAGE -->
+
+        <div class="bouquet-stage" id="bouquet-stage">
+
+          <div class="bouquet-halo"></div>
+          <div class="bouquet-shadow"></div>
+
+          <!-- BACK FLOWER LAYER -->
+
+          <div class="opening-flowers" id="opening-flowers"></div>
+
+          <!-- PAPER WRAPPING -->
+
+          <div class="wrapping" id="wrapping">
+
+            <div class="paper-back"></div>
+
+            <div class="paper-left" id="paper-left">
+              <div class="paper-texture"></div>
+              <div class="paper-fold"></div>
+            </div>
+
+            <div class="paper-right" id="paper-right">
+              <div class="paper-texture"></div>
+              <div class="paper-fold"></div>
+            </div>
+
+            <div class="paper-front" id="paper-front">
+              <div class="front-highlight"></div>
+              <div class="paper-seam"></div>
+            </div>
+
+            <div class="paper-inner" id="paper-inner"></div>
+
+          </div>
+
+          <!-- RIBBON -->
+
+          <div class="bouquet-ribbon" id="bouquet-ribbon">
+
+            <div class="ribbon-band"></div>
+
+            <div class="ribbon-loop ribbon-loop-left"></div>
+            <div class="ribbon-loop ribbon-loop-right"></div>
+
+            <div class="ribbon-knot"></div>
+
+            <div class="ribbon-tail ribbon-tail-left"></div>
+            <div class="ribbon-tail ribbon-tail-right"></div>
+
+          </div>
+
+          <!-- DECORATIVE LIGHT -->
+
+          <div class="bouquet-sparkles" id="bouquet-sparkles"></div>
+
+        </div>
+
+        <!-- OPENING CONTROLS -->
+
+        <div class="opening-controls">
+
+          <p class="little-caption" id="opening-caption">
+            Something beautiful is waiting for you.
+          </p>
+
+          <button class="primary-button" id="begin-button">
+            <span>Unwrap your little surprise</span>
+            <span class="button-arrow">♡</span>
+          </button>
+
+          <button class="text-button" id="replay-bloom" hidden>
+            Watch the flowers bloom again ↻
+          </button>
+
+          <button class="text-button" id="continue-opening" hidden>
+            Continue your journey →
+          </button>
+
+        </div>
+
+        <div class="signature">with love, Kei</div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =================================
+         CHAPTER 2: THE FLOWER GARDEN
+    ================================== -->
+
+    <section class="scene" id="scene-2">
+
+      <div class="scene-content garden-content">
+
+        <div class="eyebrow">CHAPTER TWO · LET IT BLOOM</div>
+
+        <h2 class="section-heading">
+          Look what<br>
+          <span>you've grown.</span>
+        </h2>
+
+        <p class="scene-description">
+          Every flower holds a little reminder.
+          Come closer and discover what each one has to say.
+        </p>
+
+        <div class="garden-container">
+
+          <div class="garden-sunlight"></div>
+          <div class="garden-ground"></div>
+
+          <div id="garden-flowers"></div>
+          <div id="garden-fireflies"></div>
+
+        </div>
+
+        <div class="flower-counter">
+          <span id="flower-count">0</span>
+          <span> / 5 flowers discovered</span>
+        </div>
+
+        <div class="flower-message" id="flower-message">
+
+          <div class="message-flower" id="message-flower">✿</div>
+
+          <div class="message-title" id="message-title">
+            A little reminder
+          </div>
+
+          <p id="message-text"></p>
+
+          <button id="close-message">
+            Back to my garden
+          </button>
+
+        </div>
+
+        <button class="primary-button" id="garden-next" disabled>
+          <span>Continue your journey</span>
+          <span class="button-arrow">→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- =================================
+         CHAPTER 3: THE ACHIEVEMENT
+    ================================== -->
+
+    <section class="scene" id="scene-3">
+
+      <div class="scene-content achievement-content">
+
+        <div class="eyebrow">CHAPTER THREE · A LITTLE CELEBRATION</div>
+
+        <div class="celebration-emblem">
+
+          <div class="emblem-ring ring-one"></div>
+          <div class="emblem-ring ring-two"></div>
+          <div class="emblem-center">✿</div>
+
+          <span>✧</span>
+          <span>✧</span>
+          <span>✧</span>
+
+        </div>
+
+        <h2 class="section-heading">
+          You did<br>
+          <span>amazing, Rain.</span>
+        </h2>
+
+        <p class="scene-description">
+          Before we think about the next challenge,
+          let's celebrate something you've already achieved.
+        </p>
+
+        <div class="score-card">
+
+          <div class="score-label">
+            YOUR LAST NCM EXAM
+          </div>
+
+          <div class="score-number">
+            <span id="score-value">0</span>
+            <span class="score-total">/ 150</span>
+          </div>
+
+          <div class="score-progress">
+            <div id="score-bar"></div>
+          </div>
+
+          <div class="score-percent">
+            86.67% · SOMETHING TO BE PROUD OF
+          </div>
+
+          <div class="score-decoration">✿</div>
+
+        </div>
+
+        <p class="celebration-message">
+          130 out of 150!
+
+          That's your effort, your dedication,
+          and all those hours of learning paying off.
+        </p>
+
+        <div class="congratulations">
+          I'm so proud of you.
+        </div>
+
+        <button class="primary-button" id="score-next">
+          <span>There's more I want to tell you</span>
+          <span class="button-arrow">→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- =================================
+         CHAPTER 4: LITTLE REMINDERS
+    ================================== -->
+
+    <section class="scene" id="scene-4">
+
+      <div class="scene-content encouragement-content">
+
+        <div class="eyebrow">CHAPTER FOUR · FOR THE DAYS AHEAD</div>
+
+        <h2 class="section-heading">
+          A little reminder<br>
+          <span>before your exams.</span>
+        </h2>
+
+        <p class="scene-description">
+          I know there's still a lot ahead of you.
+          I hope you remember these things along the way.
+        </p>
+
+        <div class="reminder-cards">
+
+          <button class="reminder-card" data-reminder="0">
+            <span class="card-icon">🌷</span>
+            <span class="card-title">Trust yourself</span>
+            <span class="card-subtitle">A little confidence</span>
+            <span class="card-open">Discover ↗</span>
+          </button>
+
+          <button class="reminder-card" data-reminder="1">
+            <span class="card-icon">🌹</span>
+            <span class="card-title">Take your time</span>
+            <span class="card-subtitle">A little patience</span>
+            <span class="card-open">Discover ↗</span>
+          </button>
+
+          <button class="reminder-card" data-reminder="2">
+            <span class="card-icon">🤍</span>
+            <span class="card-title">Remember to rest</span>
+            <span class="card-subtitle">A little kindness</span>
+            <span class="card-open">Discover ↗</span>
+          </button>
+
+          <button class="reminder-card" data-reminder="3">
+            <span class="card-icon">🌸</span>
+            <span class="card-title">Keep growing</span>
+            <span class="card-subtitle">A little hope</span>
+            <span class="card-open">Discover ↗</span>
+          </button>
+
+        </div>
+
+        <div class="reminder-modal" id="reminder-modal">
+
+          <div class="modal-inner">
+
+            <div id="reminder-emoji">🌷</div>
+
+            <div class="modal-title" id="reminder-title">
+              Trust yourself
+            </div>
+
+            <p id="reminder-description"></p>
+
+            <button id="reminder-close">
+              I'll remember that ♡
+            </button>
+
+          </div>
+
+        </div>
+
+        <div class="reminder-progress">
+          <span id="reminder-count">0</span> / 4 reminders discovered
+        </div>
+
+        <button class="primary-button" id="reminder-next" disabled>
+          <span>One last thing, my love</span>
+          <span class="button-arrow">→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- =================================
+         CHAPTER 5: THE FINAL BOUQUET
+    ================================== -->
+
+    <section class="scene" id="scene-5">
+
+      <div class="scene-content final-content">
+
+        <div class="eyebrow">CHAPTER FIVE · JUST FOR YOU</div>
+
+        <h2 class="section-heading final-heading">
+          And this one<br>
+          <span>is all yours.</span>
+        </h2>
+
+        <p class="scene-description">
+          Every flower, every little detail,
+          and every bit of this garden was made with you in mind.
+        </p>
+
+        <div class="final-bouquet" id="final-bouquet">
+
+          <div class="final-halo"></div>
+          <div class="final-heart">♥</div>
+
+          <div id="final-flowers"></div>
+
+          <div class="final-stems"></div>
+
+          <div class="final-paper">
+            <div class="final-paper-left"></div>
+            <div class="final-paper-right"></div>
+            <div class="final-paper-front"></div>
+          </div>
+
+          <div class="final-bow">
+            <div></div>
+            <div></div>
+            <span></span>
+          </div>
+
+        </div>
+
+        <div class="final-message" id="final-message">
+
+          <div class="final-message-script">
+            Dear Rain,
+          </div>
+
+          <p>
+            Congratulations on your 130/150.
+            I'm genuinely so proud of you.
+          </p>
+
+          <p>
+            I know your upcoming exams won't always be easy,
+            but I hope you never forget how capable you are.
+            You've already come so far, and I believe
+            you can accomplish even more.
+          </p>
+
+          <p>
+            Don't be too hard on yourself, okay?
+            Study well, take your breaks, get enough rest,
+            and remember that you don't have to figure
+            everything out all at once.
+          </p>
+
+          <p>
+            Whatever your next result may be,
+            I'll still be here cheering for you.
+          </p>
+
+          <div class="final-love">
+            I love you, Rain.
+          </div>
+
+          <div class="final-signature">
+            — Kei ♡
+          </div>
+
+        </div>
+
+        <button class="primary-button" id="bloom-final">
+          <span>Bring my bouquet to life</span>
+          <span class="button-arrow">✿</span>
+        </button>
+
+        <div class="end-note" id="end-note">
+          A little garden, made with a whole lot of love.
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>MADE WITH LOVE</span>
+    <span>✦</span>
+    <span>JUST FOR RAIN</span>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
